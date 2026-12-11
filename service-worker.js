@@ -1,5 +1,5 @@
-const staticCacheName = 'static-cache-discount-plus-v1_0_11';
-const dynamicCacheName = 'dynamic-cache-discount-plus-v1_0_11';
+const staticCacheName = 'static-cache-discount-plus-v1_0_12';
+const dynamicCacheName = 'dynamic-cache-discount-plus-v1_0_12';
 
 // Файлы, необходимые приложению для полноценной работы без интернета
 const staticAssets = [

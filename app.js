@@ -1,4 +1,4 @@
-const APP_VERSION = "1.0.11";
+const APP_VERSION = "1.0.12";
 
 // ===== Хранилища =====
 // Настройки (категории и фильтры) хранятся в localStorage под ключом
@@ -1573,7 +1573,7 @@ shareLink.addEventListener('click', async (event) => {
         try {
             await navigator.share({
                 title: 'Скидка+',
-                text: 'Попробуй это приложение!',
+                text: 'Попробуй это приложение! 📱',
                 url: window.location.href, // Текущая ссылка на приложение
             })
             console.log('Ссылка успешно отправлена')
